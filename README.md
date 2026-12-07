@@ -17,7 +17,7 @@ Computer Engineering Student · 2/4
 <br/>
 
 <p align="center">
-  <a href="https://linkedin.com/in/g%C3%B6zde-kacar-227a38322"><img src="https://img.shields.io/badge/LinkedIn-1a1325?style=for-the-badge&logo=linkedin&logoColor=b9a6e0"/></a>
+  <a href="https://linkedin.com/in/gozde-kacar"><img src="https://img.shields.io/badge/LinkedIn-1a1325?style=for-the-badge&logo=linkedin&logoColor=b9a6e0"/></a>
   <a href="mailto:gozdekacar02@gmail.com"><img src="https://img.shields.io/badge/Gmail-1a1325?style=for-the-badge&logo=gmail&logoColor=b9a6e0"/></a>
 </p>
 
