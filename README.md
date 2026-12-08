@@ -25,6 +25,7 @@ Computer Engineering Student · 2nd year | I enjoy building practical tools, esp
   <a href="https://gozdekcr.github.io/portfolio"><img src="https://img.shields.io/badge/Portfolio-9047FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/gozde-kacar/"><img src="https://img.shields.io/badge/LinkedIn-9047FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:gozdekacar02@gmail.com"><img src="https://img.shields.io/badge/Gmail-9047FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://huggingface.co/gozdekcr"><img src="https://img.shields.io/badge/Hugging%20Face-9047FF?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face" /></a>
 </p>
 
 <p align="center">
