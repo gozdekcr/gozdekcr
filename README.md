@@ -1,6 +1,11 @@
 ## Gözde Kacar
 
-Computer Engineering Student · 2nd year
+Computer Engineering Student · 2nd year | I enjoy building practical tools, especially where AI meets everyday problems, and I'm interested in data, backend development and cybersecurity.
+
+
+**🔭 Currently working on:** Building my foundations in SQL, data and backend development through hands-on projects
+
+**🌱 Currently learning:** SQL, databases and backend development
 
 <br>
 
