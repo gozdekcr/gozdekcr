@@ -2,17 +2,19 @@
 
 Computer Engineering Student · 2nd year
 
+<br>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,c,html,css,react,tailwind,git,github,vscode,figma&theme=dark&perline=11" alt="Tech stack" />
 </p>
 
-### 📊 Stats
+<br>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=gozdekcr&border=2a2238&background=0e0b14&ring=9047FF&fire=B99AFF&currStreakLabel=B99AFF&sideLabels=e6e1ef&currStreakNum=ffffff&sideNums=ffffff&dates=8a8496&stroke=2a2238" alt="GitHub streak" />
 </p>
 
-### 📫 Contact
+ <br>
 
 <p align="center">
   <a href="https://gozdekcr.github.io/portfolio"><img src="https://img.shields.io/badge/Portfolio-9047FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
